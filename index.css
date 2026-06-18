@@ -1,0 +1,55 @@
+
+body {
+  background-color: #f0f4f8;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.card-header {
+  background: linear-gradient(135deg, #0d6efd, #6610f2) !important;
+  border-radius: 8px 8px 0 0;
+}
+
+
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  transition: background 0.2s;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa;
+}
+
+/* Task text span */
+.task-text {
+  flex-grow: 1;
+  cursor: pointer;          
+  font-size: 1rem;
+}
+
+
+.task-text.completed {
+  text-decoration: line-through;
+  color: #adb5bd;
+}
+
+
+.btn-action {
+  margin-left: 6px;
+  padding: 3px 9px;
+  font-size: 0.8rem;
+}
+
+
+#emptyMsg {
+  font-size: 0.9rem;
+}
